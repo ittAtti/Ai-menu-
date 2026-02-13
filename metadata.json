@@ -1,0 +1,8 @@
+{
+  "name": "Ai Menu - Productivity Excellence",
+  "description": "A high-end productivity platform featuring AI-driven insights, a massive digital marketplace, and advanced agentic content generation.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
